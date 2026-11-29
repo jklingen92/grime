@@ -1,5 +1,5 @@
 {% extends "grime/base.html" %}
-{% load static %}
+{% load static grime_version %}
 
 {% block title %}Documents{% endblock %}
 
@@ -129,6 +129,7 @@
     {% endif %}
   </div>
 
+  <footer class="text-muted small text-center mt-4" id="gl-version">Grime v{% grime_version %}</footer>
 {% endblock %}
 
 {% block modals %}
